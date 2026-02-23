@@ -1,0 +1,10 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../../4x1mux/4x1mux.srcs/sources_1/new/4x1mux.vhd" \
+"../../../../ALU.srcs/sources_1/new/ALU.vhd" \
+"../../../../../adder8bit/adder8bit.srcs/sources_1/new/adder8bit.vhd" \
+"../../../../ALU.srcs/sources_1/new/logic_unit.vhd" \
+"../../../../ALU.srcs/sim_1/new/tb_alu.vhd" \
+
+# Do not sort compile order
+nosort
